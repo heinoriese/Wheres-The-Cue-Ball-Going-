@@ -18,6 +18,7 @@ These were the open forks. Now answered.
 - [x] **Climax tone:** monster unleashed — but the ending stays *uneasy*. No one's quite sure what it means, and the expected crackdown never comes because **Vetko doesn't care** (the fist doesn't come back down — the meta bleeding through without being named). Nothing here gets explained in this book.
 - [x] **Doug Goode is never named in this book** — his real identity stays prequel-only. Nothing to cut; the "on-page Doug Goode scenes" the assessment flagged were old notes that never got in.
 - [x] **Julie:** taken → held unconscious in the van (as already written) → her mind fried by Harmony → **found by John himself when they release the Crows near the end, a weird husk woman.** The mystery that opens the book, answered late, by the protagonist, with a person-shaped hole where Julie was. One coherent arc — only "dead early" and "Roger kills her" get cut.
+- [x] **Vetko Block is Baxter Dury.** That's the casting in your head for every Vetko line and entrance: the slim grey suit, skinny tie and battered Converse, grey stubble, the low gravel voice with a bit of cockney, menace delivered as if he's bored by it. His return description already matches. When writing or editing him, he speaks in that half-spoken, sardonic, unhurried register — never shouting, never explaining himself.
 
 *Binned as not-real (the assessment over-reached):* the "42 vs 88 zones" contradiction — you never state a total, they're just zone numbers; and "Doug Goode on-page vs prequel" — he's never in the book.
 
